@@ -1,0 +1,126 @@
+page  3  markers 1.5 pt (0.0, 0.0, 0.0) x                        n=  10  randn: r=-0.962 @ 1538  rand: r=-0.958 @ 1578
+page  3  markers 1.5 pt (0.0, 0.0, 0.0) y                        n=  10  randn: r=-0.938 @ 7619  rand: r=+0.929 @ 7721
+page  3  markers 1.5 pt any x                                    n=  10  randn: r=-0.962 @ 1538  rand: r=-0.958 @ 1578
+page  3  markers 1.5 pt any y                                    n=  10  randn: r=-0.938 @ 7619  rand: r=+0.929 @ 7721
+page  5  markers 2.9 pt (0.0, 0.0, 0.0) x                        n=  22  randn: r=-0.742 @ 7063  rand: r=-0.797 @ 7215
+page  5  markers 2.9 pt (0.0, 0.0, 0.0) y                        n=  22  randn: r=-0.727 @ 6979  rand: r=-0.749 @ 3350
+page  5  markers 2.9 pt any x                                    n=  22  randn: r=-0.742 @ 7063  rand: r=-0.797 @ 7215
+page  5  markers 2.9 pt any y                                    n=  22  randn: r=-0.727 @ 6979  rand: r=-0.749 @ 3350
+page  5  markers 2.6 pt (0.0, 0.0, 0.0) x                        n=  14  randn: r=-0.845 @ 7617  rand: r=-0.915 @ 10992
+page  5  markers 2.6 pt (0.0, 0.0, 0.0) y                        n=  14  randn: r=+0.844 @ 3179  rand: r=-0.907 @ 3282
+page  5  markers 2.6 pt any x                                    n=  14  randn: r=-0.845 @ 7617  rand: r=-0.915 @ 10992
+page  5  markers 2.6 pt any y                                    n=  14  randn: r=+0.844 @ 3179  rand: r=-0.907 @ 3282
+page  5  markers 3.8 pt (0.0, 0.0, 0.0) x                        n=  16  randn: r=-0.821 @ 2432  rand: r=+0.868 @ 1802
+page  5  markers 3.8 pt (0.0, 0.0, 0.0) y                        n=  16  randn: r=-0.833 @ 1293  rand: r=-0.844 @ 8266
+page  5  markers 3.8 pt any x                                    n=  16  randn: r=-0.821 @ 2432  rand: r=+0.868 @ 1802
+page  5  markers 3.8 pt any y                                    n=  16  randn: r=-0.833 @ 1293  rand: r=-0.844 @ 8266
+page  5  bars 104.4 pt (1.0, 1.0, 1.0) x                         n=   8  randn: r=-0.967 @ 8854  rand: r=-0.992 @ 1367
+page  5  bars 104.4 pt (1.0, 1.0, 1.0) top                       n=   8  randn: r=+0.960 @ 7687  rand: r=-0.970 @ 4687
+page  5  bars 104.4 pt (1.0, 1.0, 1.0) bottom                    n=   8  randn: r=+0.960 @ 7687  rand: r=-0.970 @ 4687
+page 10  polyline x                                              n=   9  randn: r=-0.982 @ 10869  rand: r=-0.969 @ 11106
+page 10  polyline y                                              n=   9  randn: r=+0.960 @ 1187  rand: r=+0.972 @ 8137
+page 10  polyline x                                              n=  10  randn: r=-0.959 @ 1187  rand: r=+0.919 @ 11365
+page 10  polyline y                                              n=  10  randn: r=+0.943 @ 10869  rand: r=-0.941 @ 6898
+page 10  polyline x                                              n=  13  randn: r=+0.906 @ 8525  rand: r=+0.905 @ 8900
+page 10  polyline y                                              n=  13  randn: r=+0.900 @ 251  rand: r=+0.877 @ 10994
+page 10  polyline x                                              n=   9  randn: r=-0.976 @ 10869  rand: r=-0.968 @ 11106
+page 10  polyline y                                              n=   9  randn: r=+0.960 @ 1187  rand: r=+0.972 @ 8137
+page 10  polyline x                                              n= 100  randn: r=-0.358 @ 5333  rand: r=+0.353 @ 7130
+page 10  polyline y                                              n= 100  randn: r=+0.358 @ 5333  rand: r=-0.353 @ 7130
+page 10  polyline x                                              n=  12  randn: r=-0.901 @ 3786  rand: r=+0.906 @ 10997
+page 10  polyline y                                              n=  12  randn: r=-0.892 @ 8522  rand: r=-0.885 @ 9184
+page 10  polyline x                                              n=   9  randn: r=-0.963 @ 627  rand: r=-0.953 @ 6089
+page 10  polyline y                                              n=   9  randn: r=+0.957 @ 11188  rand: r=-0.959 @ 953
+page 10  polyline x                                              n=   9  randn: r=-0.963 @ 627  rand: r=-0.953 @ 3093
+page 10  polyline y                                              n=   9  randn: r=-0.962 @ 11403  rand: r=-0.965 @ 1954
+page 10  markers 3.7 pt (0.0, 0.0, 0.0) x                        n=   9  randn: r=+0.953 @ 1439  rand: r=-0.988 @ 9139
+page 10  markers 3.7 pt (0.0, 0.0, 0.0) y                        n=   9  randn: r=+0.956 @ 3434  rand: r=+0.966 @ 8140
+page 10  markers 3.7 pt any x                                    n=   9  randn: r=+0.953 @ 1439  rand: r=-0.988 @ 9139
+page 10  markers 3.7 pt any y                                    n=   9  randn: r=+0.956 @ 3434  rand: r=+0.966 @ 8140
+page 10  markers 5.1 pt any x                                    n=  13  randn: r=+0.858 @ 8093  rand: r=-0.874 @ 411
+page 10  markers 5.1 pt any y                                    n=  13  randn: r=-0.850 @ 128  rand: r=-0.946 @ 10992
+page 10  markers 3.4 pt (0.15, 0.15, 0.15) x                     n=  11  randn: r=+0.902 @ 922  rand: r=+0.915 @ 6513
+page 10  markers 3.4 pt (0.15, 0.15, 0.15) y                     n=  11  randn: r=+0.940 @ 8206  rand: r=+0.921 @ 6476
+page 10  markers 3.4 pt any x                                    n=  11  randn: r=+0.902 @ 922  rand: r=+0.915 @ 6513
+page 10  markers 3.4 pt any y                                    n=  11  randn: r=+0.940 @ 8206  rand: r=+0.921 @ 6476
+page 10  markers 4.5 pt any x                                    n= 100  randn: r=+1.000 @ 4520  rand: r=+0.609 @ 4629   <-- HIT
+page 10  markers 4.5 pt any y                                    n= 100  randn: r=-0.784 @ 4520  rand: r=-0.641 @ 4831
+page 10  markers 4.8 pt (0.0, 0.0, 0.0) x                        n= 100  randn: r=+1.000 @ 4520  rand: r=+0.609 @ 4629   <-- HIT
+page 10  markers 4.8 pt (0.0, 0.0, 0.0) y                        n= 100  randn: r=-0.784 @ 4520  rand: r=-0.641 @ 4831
+page 10  markers 4.8 pt any x                                    n= 100  randn: r=+1.000 @ 4520  rand: r=+0.609 @ 4629   <-- HIT
+page 10  markers 4.8 pt any y                                    n= 100  randn: r=-0.784 @ 4520  rand: r=-0.641 @ 4831
+page 10  markers 2.6 pt (0.0, 0.0, 0.0) x                        n=  14  randn: r=+0.855 @ 8093  rand: r=-0.846 @ 10992
+page 10  markers 2.6 pt (0.0, 0.0, 0.0) y                        n=  14  randn: r=-0.898 @ 5561  rand: r=-0.879 @ 6503
+page 10  markers 2.6 pt any x                                    n=  14  randn: r=+0.855 @ 8093  rand: r=-0.846 @ 10992
+page 10  markers 2.6 pt any y                                    n=  14  randn: r=-0.898 @ 5561  rand: r=-0.879 @ 6503
+page 10  markers 2.7 pt (0.0, 0.0, 0.0) x                        n=   9  randn: r=-0.974 @ 1857  rand: r=-0.958 @ 3801
+page 10  markers 2.7 pt (0.0, 0.0, 0.0) y                        n=   9  randn: r=+0.954 @ 3435  rand: r=+0.963 @ 8093
+page 10  markers 2.7 pt any x                                    n=   9  randn: r=-0.974 @ 1857  rand: r=-0.958 @ 3801
+page 10  markers 2.7 pt any y                                    n=   9  randn: r=+0.954 @ 3435  rand: r=+0.963 @ 8093
+page 10  bars 1.7 pt (0.15, 0.15, 0.15) x                        n=   8  randn: r=+0.968 @ 1190  rand: r=+0.958 @ 2251
+page 10  bars 1.7 pt (0.15, 0.15, 0.15) top                      n=   8  randn: r=+0.941 @ 548  rand: r=-0.970 @ 3429
+page 10  bars 1.7 pt (0.15, 0.15, 0.15) bottom                   n=   8  randn: r=+0.941 @ 548  rand: r=-0.970 @ 3429
+page 11  polyline x                                              n=  11  randn: r=+0.941 @ 2107  rand: r=+0.909 @ 3301
+page 11  polyline y                                              n=  11  randn: r=+0.965 @ 106  rand: r=+0.980 @ 112
+page 11  polyline x                                              n=  15  randn: r=-0.881 @ 8870  rand: r=+0.902 @ 3366
+page 11  polyline y                                              n=  15  randn: r=-0.869 @ 5257  rand: r=-0.923 @ 8476
+page 11  polyline x                                              n=  11  randn: r=+0.941 @ 2107  rand: r=+0.909 @ 3301
+page 11  polyline y                                              n=  11  randn: r=+0.965 @ 106  rand: r=+0.980 @ 112
+page 11  polyline x                                              n=  15  randn: r=-0.881 @ 8870  rand: r=+0.902 @ 3366
+page 11  polyline y                                              n=  15  randn: r=-0.869 @ 5257  rand: r=-0.923 @ 8476
+page 11  polyline x                                              n=  15  randn: r=+0.869 @ 5257  rand: r=+0.923 @ 8476
+page 11  polyline y                                              n=  15  randn: r=+0.881 @ 8870  rand: r=-0.902 @ 3366
+page 11  polyline x                                              n=   9  randn: r=-0.960 @ 1187  rand: r=-0.972 @ 8137
+page 11  polyline y                                              n=   9  randn: r=-0.980 @ 6450  rand: r=+0.970 @ 11106
+page 11  polyline x                                              n= 200  randn: r=+0.226 @ 6958  rand: r=-0.247 @ 11509
+page 11  polyline y                                              n= 200  randn: r=-0.215 @ 11230  rand: r=+0.235 @ 7075
+page 11  polyline x                                              n=  11  randn: r=+0.941 @ 2107  rand: r=+0.909 @ 3301
+page 11  polyline y                                              n=  11  randn: r=+0.965 @ 106  rand: r=+0.980 @ 112
+page 11  polyline x                                              n=  15  randn: r=-0.881 @ 8870  rand: r=+0.902 @ 3366
+page 11  polyline y                                              n=  15  randn: r=-0.869 @ 5257  rand: r=-0.923 @ 8476
+page 11  markers 3.4 pt any x                                    n=   8  randn: r=+0.961 @ 5700  rand: r=+0.953 @ 3952
+page 11  markers 3.4 pt any y                                    n=   8  randn: r=-0.965 @ 8854  rand: r=-0.993 @ 1367
+page 11  markers 3.8 pt (0.0, 0.0, 0.0) x                        n=  10  randn: r=+0.915 @ 923  rand: r=+0.942 @ 2551
+page 11  markers 3.8 pt (0.0, 0.0, 0.0) y                        n=  10  randn: r=-0.943 @ 5564  rand: r=+0.950 @ 8093
+page 11  markers 3.8 pt any x                                    n=  12  randn: r=-0.939 @ 5962  rand: r=-0.925 @ 6098
+page 11  markers 3.8 pt any y                                    n=  12  randn: r=-0.952 @ 8874  rand: r=-0.911 @ 9067
+page 11  markers 3.1 pt (0.15, 0.15, 0.15) x                     n=  13  randn: r=+0.850 @ 6368  rand: r=-0.897 @ 10994
+page 11  markers 3.1 pt (0.15, 0.15, 0.15) y                     n=  13  randn: r=-0.902 @ 5561  rand: r=-0.917 @ 6503
+page 11  markers 3.1 pt any x                                    n=  15  randn: r=+0.815 @ 4974  rand: r=-0.890 @ 9066
+page 11  markers 3.1 pt any y                                    n=  15  randn: r=+0.829 @ 11353  rand: r=-0.819 @ 10992
+page 11  markers 3.5 pt (0.15, 0.15, 0.15) x                     n=  11  randn: r=+0.878 @ 9565  rand: r=+0.918 @ 9770
+page 11  markers 3.5 pt (0.15, 0.15, 0.15) y                     n=  11  randn: r=-0.931 @ 5564  rand: r=-0.937 @ 6888
+page 11  markers 3.5 pt any x                                    n=  11  randn: r=+0.878 @ 9565  rand: r=+0.918 @ 9770
+page 11  markers 3.5 pt any y                                    n=  11  randn: r=-0.931 @ 5564  rand: r=-0.937 @ 6888
+page 11  markers 0.8 pt (0.15, 0.15, 0.15) x                     n=  13  randn: r=+0.905 @ 5971  rand: r=-0.933 @ 10995
+page 11  markers 0.8 pt (0.15, 0.15, 0.15) y                     n=  13  randn: r=-0.874 @ 400  rand: r=-0.869 @ 5766
+page 11  markers 0.8 pt any x                                    n=  20  randn: r=+0.804 @ 3870  rand: r=+0.799 @ 3964
+page 11  markers 0.8 pt any y                                    n=  20  randn: r=-0.744 @ 2898  rand: r=-0.758 @ 9063
+page 11  markers 3.6 pt any x                                    n=   8  randn: r=+0.978 @ 2298  rand: r=+0.969 @ 3770
+page 11  markers 3.6 pt any y                                    n=   8  randn: r=+0.983 @ 2677  rand: r=-0.970 @ 4228
+page 11  markers 2.8 pt (0.0, 0.0, 0.0) x                        n=   8  randn: r=-0.966 @ 8854  rand: r=-0.991 @ 1367
+page 11  markers 2.8 pt (0.0, 0.0, 0.0) y                        n=   8  randn: r=-0.972 @ 8854  rand: r=-0.988 @ 1367
+page 11  markers 2.8 pt any x                                    n=   8  randn: r=-0.966 @ 8854  rand: r=-0.991 @ 1367
+page 11  markers 2.8 pt any y                                    n=   8  randn: r=-0.972 @ 8854  rand: r=-0.988 @ 1367
+page 14  polyline x                                              n=  25  randn: r=+0.821 @ 7546  rand: r=+0.874 @ 7705
+page 14  polyline y                                              n=  25  randn: r=-0.732 @ 5015  rand: r=-0.798 @ 5135
+page 14  polyline x                                              n=  15  randn: r=-0.881 @ 8870  rand: r=+0.902 @ 3366
+page 14  polyline y                                              n=  15  randn: r=-0.869 @ 5257  rand: r=-0.923 @ 8476
+page 14  polyline x                                              n= 100  randn: r=-0.358 @ 5333  rand: r=+0.353 @ 7130
+page 14  polyline y                                              n= 100  randn: r=-0.343 @ 5338  rand: r=-0.345 @ 7075
+page 14  polyline x                                              n= 100  randn: r=-0.358 @ 5333  rand: r=+0.353 @ 7130
+page 14  polyline y                                              n= 100  randn: r=-0.343 @ 5338  rand: r=-0.345 @ 7075
+page 14  polyline x                                              n= 100  randn: r=-0.358 @ 5333  rand: r=+0.353 @ 7130
+page 14  polyline y                                              n= 100  randn: r=+0.000 @ -1  rand: r=+0.000 @ -1
+page 14  polyline x                                              n=  11  randn: r=+0.939 @ 2107  rand: r=+0.921 @ 3655
+page 14  polyline y                                              n=  11  randn: r=+0.964 @ 106  rand: r=+0.980 @ 112
+page 14  polyline x                                              n=  15  randn: r=-0.881 @ 8870  rand: r=+0.902 @ 3366
+page 14  polyline y                                              n=  15  randn: r=-0.850 @ 5257  rand: r=-0.921 @ 8476
+page 14  polyline x                                              n=  25  randn: r=+0.821 @ 7546  rand: r=+0.874 @ 7705
+page 14  polyline y                                              n=  25  randn: r=-0.732 @ 5015  rand: r=-0.798 @ 5135
+page 14  polyline x                                              n=  17  randn: r=+0.805 @ 8860  rand: r=-0.913 @ 10989
+page 14  polyline y                                              n=  17  randn: r=-0.798 @ 8122  rand: r=+0.889 @ 3279
+page 14  polyline x                                              n= 100  randn: r=-0.358 @ 5333  rand: r=+0.353 @ 7130
+page 14  polyline y                                              n= 100  randn: r=-0.395 @ 4626  rand: r=+0.361 @ 7570
+
+124 series from 16 pages; 3 with |r| > 0.98 (series of at least 20) against a window of rng(1) randn or rand

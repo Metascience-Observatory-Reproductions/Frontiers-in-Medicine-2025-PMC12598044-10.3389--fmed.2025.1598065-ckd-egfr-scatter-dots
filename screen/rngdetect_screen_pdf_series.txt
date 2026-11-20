@@ -1,0 +1,6 @@
+rngdetect screen (CPU, default matchers: ordered, sorted, trend; main index of 26,489 streams) of every vector series of the article PDF
+(x or y centres of families of >= 8 identical markers, polyline vertices, bar edges; coordinates in PDF points, extracted as in scan_other_series.py).
+100 series files screened; hits:
+p10_034_markers_4p5_pt_any_x.csv: tier 1, matlab:normal, seed 1, stream position 4520, n 100, value = 172.7540 + 26.8276 * draw, relative residual 3.0e-06
+p10_036_markers_4p8_pt_0p0_0p0_0p0_x.csv: tier 1, matlab:normal, seed 1, stream position 4520, n 100, value = 172.7540 + 26.8276 * draw, relative residual 1.9e-06
+p14_100_polyline_y.csv: tier 1, matlab:normal, seed 42, stream position 0, n 100, value = 251.3263 + -8.3313 * draw, relative residual 1.3e-05

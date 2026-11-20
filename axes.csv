@@ -1,0 +1,33 @@
+axis,tick_pt,tick_value
+x (eGFR),92.27,-3
+x (eGFR),119.10,-2
+x (eGFR),145.93,-1
+x (eGFR),172.75,0
+x (eGFR),199.58,1
+x (eGFR),226.41,2
+x (eGFR),253.24,3
+y (Prediction Result),397.41,-3
+y (Prediction Result),372.96,-2
+y (Prediction Result),348.51,-1
+y (Prediction Result),324.06,0
+y (Prediction Result),299.62,1
+y (Prediction Result),275.17,2
+Figure 7b y,213.831,0
+Figure 7b y,193.035,0.2
+Figure 7b y,172.239,0.4
+Figure 7b y,151.443,0.6
+Figure 7b y,130.647,0.8
+Figure 7b y,109.851,1.0
+Figure 9b y,213.049,0.5
+Figure 9b y,190.272,0.6
+Figure 9b y,167.494,0.7
+Figure 9b y,144.717,0.8
+Figure 9b y,121.940,0.9
+Figure 9b y,99.163,1.0
+Figure 10f y,280.486,0.82
+Figure 10f y,272.155,0.84
+Figure 10f y,263.823,0.86
+Figure 10f y,255.492,0.88
+Figure 10f y,247.161,0.9
+Figure 10f y,238.830,0.92
+Figure 10f y,230.498,0.94
